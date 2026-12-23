@@ -47,15 +47,15 @@ Look up [Shark covers](https://www.tto.com.au/collections/byd-shark-tonneau-cove
 
 ### TPMS · Australian Shark 6 replacement tyre pressure sensors
 
-**Australian Shark 6 Premium (1.5 L) — SA3HE-3609200B.** Owner-confirmed fitment. Use this part number to select the Australian Premium sensor from TOP BYD. Check the original code if the wheels or sensors have changed. Fitment on Performance and Dynamic Cab Chassis is unconfirmed. Do not extrapolate this code to those grades or other markets.
+**BYD's instruction comes first.** Both Australian handbooks say the system must be matched again after replacing wheel rims or the spare, or rotating tyres, and to have a BYD authorised dealer or service provider do it (original PDF p. 157, 2.0 Turbo p. 187). The tyre maintenance sections also send owners there for matching after tyre replacement (original p. 209, Turbo p. 253). The original handbook recommends that BYD technicians install or replace the sensors (p. 157).
 
-**Do I need dealer recoding?** Shark 6 owners report that compatible replacement sensors were recognised automatically without dealer recoding. One TOP BYD reviewer reported immediate recognition with SA3HE-3609200B. Another reported recognition after two short trips and restarts. Treat these as owner experiences, not a guaranteed procedure or universal part number.
+**Australian Shark 6 Premium (1.5 L): SA3HE-3609200B.** The owner who maintains this guide fitted this part number to their own Australian Premium. This is one first-hand report, not BYD fitment data. Fitment on Performance and Dynamic Cab Chassis is unconfirmed. Match the code on the original sensor before ordering, especially if the wheels or sensors have been changed.
 
-**Buying:** Select the Australian-market version when ordering [TOP BYD replacement TPMS sensors](https://www.topbyd.com/en-au/products/tpms-for-byd). If the shop offers only part numbers, match the original sensor code or ask TOP BYD to confirm Australian fitment for the exact build and grade before ordering. Selecting Australia or AUD for shipping and currency does not select the sensor.
+**Will the ute recognise them without a dealer?** Some owners report that it does, but do not promise it. On the TOP BYD page checked 24 December 2026, the clearest reports of automatic recognition came from BYD Seal U owners. One review appears to come from a UK Shark owner. Another says a BYD Atto 2 did not recognise the sensors by itself. No review checked names an Australian Shark 6.
 
-**Check the result:** Verify that all four readings appear and correspond to the correct wheels. If they do and there is no fault warning, do not infer that dealer coding is required. If readings are missing or assigned to the wrong wheels, or a warning persists, check tyre pressures with a gauge and have a tyre specialist investigate.
+**Buying:** [TOP BYD replacement TPMS sensors](https://www.topbyd.com/en-au/products/tpms-for-byd). The page lists several part numbers and does not say which vehicle, year or market each one fits. Match the original sensor code or have TOP BYD confirm fitment in writing. Choosing Australia or AUD sets shipping and currency, not the sensor.
 
-**Handbook context:** The original (PDF pp. 157, 209) and 2.0 Turbo (pp. 187, 253) handbooks discuss matching after wheel or tyre changes and rotations. Those passages do not establish that every replacement sensor requires dealer programming. Explain this distinction if asked. No official withdrawal of the matching guidance has been verified.
+**Check the result:** Set pressures with a gauge first. Confirm that all four readings appear and belong to the correct wheels. To test positions, change one tyre's pressure slightly while parked, see which reading changes, then reset it. If a reading is missing or on the wrong wheel, or a warning stays on, have BYD or a tyre specialist match the system. Do not rely on the display until it is fixed.
 
 ### Yehua (Ye Hua / YeHua)
 Australian retailer listings, checked 23 December 2026.
@@ -82,14 +82,16 @@ Vendor information checked 23 December 2026. Compare these with Sharkware when a
 
 ### Sharktooth
 [Developer feature list](https://www.sharktoothapp.com/) · [Purchase, compatibility and privacy terms](https://www.sharktoothapp.com/policies)
-- The developer lists Shark 6 Premium. Performance is marked as coming soon. Dynamic Cab Chassis support is unconfirmed.
+- The developer supports Shark 6 Premium only. It says Performance is not supported yet and is being worked on. It does not mention Dynamic Cab Chassis. Checked 24 December 2026.
 - Features include live vehicle data, custom dashboards and cluster layouts, Sentry and four-camera recording with compatible cameras and storage.
 - Optional physical controls use compatible DiKey hardware. The developer specifically excludes Sharkware Trigger controls. Check the latest release before buying hardware.
+- **Before installing:** the terms put installation at the owner's risk and disclaim responsibility, as far as the law allows, for head-unit damage and for vehicle or head-unit warranty claims. They preserve Australian Consumer Law rights. BYD over-the-air updates may affect compatibility.
+- **Privacy and licence:** the Android companion sends the licence key and VIN data to the developer's licensing service. A licence covers one vehicle.
 
 ### Sharkify
 [Android companion on Google Play](https://play.google.com/store/apps/details?id=au.com.sharkify.companion) · [iPhone companion on the Australian App Store](https://apps.apple.com/au/app/sharkify/id6831323852)
 - Promptive Group describes an in-vehicle app with a phone companion. The ute handles dashcam recording, parked Sentry events, Camp mode and a custom instrument cluster. The phone can review and save footage over Wi-Fi.
-- Driving recordings use front and rear cameras with optional side views. Check storage, camera availability and privacy settings. A compatible phone alone does not establish support for a vehicle grade or OTA version.
+- Driving recordings use front and rear cameras with optional side views. Check storage, camera availability and privacy settings. A compatible phone alone does not establish support for a vehicle grade or OTA version. The Google Play listing names the Shark 6 but no grade. Its warranty and data terms have not been reviewed here, so read them before installing.
 
 ## Suspension and shock absorbers
 - Pedders [TrakRyder 144006](https://www.pedders.com.au/product/pedders-trakryder-shock-absorber-144006) and [Foam Cell 154006](https://www.pedders.com.au/product/pedders-trakryder-foam-cell-shock-absorber-154006) list 1.5 AWD and 2026+ 2.0 plug-in hybrid. [Foam Cell 151006](https://www.pedders.com.au/product/pedders-trakryder-foam-cell-shock-absorber-151006) lists 1.5 AWD. Confirm position, springs, ride height and exact grade for each.

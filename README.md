@@ -2,20 +2,20 @@
 
 An independent ChatGPT plugin for Australian Shark 6 owners. Find a control, compare grades or check what another owner fitted to their ute.
 
-**[Download the latest release](https://github.com/munecito/BYD-Shark-6-Australia/releases/latest)** · [Suggest a part or correction](https://github.com/munecito/BYD-Shark-6-Australia/issues/new?template=feedback.yml) · [Browse the parts guide](parts.md)
+**[Download v1.6.4](https://github.com/munecito/BYD-Shark-6-Australia/raw/main/downloads/Shark-6-Australia-Community-1.6.4.zip)** (39 MB) · [Suggest a part or correction](https://github.com/munecito/BYD-Shark-6-Australia/issues/new?template=feedback.yml) · [Browse the parts guide](parts.md)
 
 ## Install in ChatGPT
 
-1. Under **Assets**, download the ZIP whose name starts with **Shark-6-Australia-Community-**. Skip GitHub’s automatic source archives.
-2. Leave the ZIP compressed. Open [Plugins](https://chatgpt.com/plugins) in ChatGPT on the web and choose **Add ZIP file** if available on your account.
-3. Select the downloaded ZIP and follow the prompts. Try asking “Where’s the handbrake on a Shark 6 Premium? Show me the handbook page.”
+1. Use the download link above. Leave the ZIP compressed.
+2. Open [Plugins](https://chatgpt.com/plugins) in ChatGPT in a web browser and choose **Add → Upload plugin archive**. The option may not appear on every account.
+3. Select the ZIP, click **Add plugin**, then **Connect**. Try asking “Where’s the handbrake on a Shark 6 Premium? Show me the handbook page.”
 
-Imported copies do not update automatically. Use the latest release link above for new versions.
+Imported copies do not update automatically. Come back to this page for new versions. Earlier versions are under [Releases](https://github.com/munecito/BYD-Shark-6-Australia/releases).
 
 ## What’s inside
 
 - The Australian original and 2.0 Turbo handbooks, including diagrams and searchable text.
-- A [2026 comparison](specs-2026.md) of Dynamic Cab Chassis, Premium and Performance.
+- A [2026 comparison](specs-2026.md) of Dynamic Cab Chassis, Premium and Performance, including how much load is left when towing.
 - Aftermarket parts, accessories and software with fitment checks. Supplier links and owner reports are starting points. Confirm vehicle-specific limits and parts before relying on them.
 
 ## Help improve the guide
