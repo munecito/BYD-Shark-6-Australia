@@ -1,0 +1,34 @@
+name: Suggest a part or correction
+description: Share a fitment result, supplier, correction or idea.
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Please remove VINs, number plates and personal details from text and photos.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you sharing?
+      options:
+        - Part or accessory I fitted
+        - Supplier or product listing
+        - Correction
+        - Plugin problem or suggestion
+    validations:
+      required: true
+  - type: input
+    id: vehicle
+    attributes:
+      label: Model year and grade
+      placeholder: 2025 Premium, factory sports bar
+  - type: textarea
+    id: details
+    attributes:
+      label: What should we add or change?
+      description: Include the part number, fitment result, adaptor or software version if relevant. Mention whether you tried it yourself.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Evidence or reference
+      description: Supplier link, handbook page or a cropped photo you have permission to share.
