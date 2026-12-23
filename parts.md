@@ -45,6 +45,18 @@ Look up [Shark covers](https://www.tto.com.au/collections/byd-shark-tonneau-cove
 ### TOP BYD (TOPBYD)
 [Shark 6 catalogue](https://www.topbyd.com/en-au/collections/byd-shark-accessories) and [exterior range](https://www.topbyd.com/en-au/collections/byd-shark-6-exterior). Look for right-hand-drive floor mats, console storage and screen protectors. Check steering side, screen size and trim. Confirm currency and Australian delivery before quoting. Treat as aftermarket.
 
+### TPMS · Australian Shark 6 replacement tyre pressure sensors
+
+**Australian Shark 6 Premium (1.5 L) — SA3HE-3609200B.** Owner-confirmed fitment. Use this part number to select the Australian Premium sensor from TOP BYD. Check the original code if the wheels or sensors have changed. Fitment on Performance and Dynamic Cab Chassis is unconfirmed. Do not extrapolate this code to those grades or other markets.
+
+**Do I need dealer recoding?** Shark 6 owners report that compatible replacement sensors were recognised automatically without dealer recoding. One TOP BYD reviewer reported immediate recognition with SA3HE-3609200B. Another reported recognition after two short trips and restarts. Treat these as owner experiences, not a guaranteed procedure or universal part number.
+
+**Buying:** Select the Australian-market version when ordering [TOP BYD replacement TPMS sensors](https://www.topbyd.com/en-au/products/tpms-for-byd). If the shop offers only part numbers, match the original sensor code or ask TOP BYD to confirm Australian fitment for the exact build and grade before ordering. Selecting Australia or AUD for shipping and currency does not select the sensor.
+
+**Check the result:** Verify that all four readings appear and correspond to the correct wheels. If they do and there is no fault warning, do not infer that dealer coding is required. If readings are missing or assigned to the wrong wheels, or a warning persists, check tyre pressures with a gauge and have a tyre specialist investigate.
+
+**Handbook context:** The original (PDF pp. 157, 209) and 2.0 Turbo (pp. 187, 253) handbooks discuss matching after wheel or tyre changes and rotations. Those passages do not establish that every replacement sensor requires dealer programming. Explain this distinction if asked. No official withdrawal of the matching guidance has been verified.
+
 ### Yehua (Ye Hua / YeHua)
 Australian retailer listings, checked 23 December 2026.
 - [The Shiver · tailgate seal kit](https://shiverclub.com.au/product/tailgate-seal-kit/). Lists 2024–26 Shark 6 Premium and Performance. Check existing tub and tailgate hardware. No cab chassis fitment established. Treat sealing performance as a vendor claim.
@@ -65,10 +77,23 @@ For the electric Roll R Cover compare [BSH4RS3.5](https://hsputelids.com/electri
 - For control and display options check Sharkware Hub, Shark Trigger physical controls and Cluster Pro gauges. For camping check Sharkware Camp Mode. Also check SharkGuard, the USB & Storage Module and ambient lighting for availability.
 - Before advising on installation or an update, identify the grade, head unit and current BYD OTA version. Check the exact product listing for current support and release status. Premium OTA listings do not establish support for Performance, Dynamic Cab Chassis or later updates. Check licence, bundled hardware and storage requirements separately. For recording features check permissions, retention and access to footage.
 
+## Sharktooth and Sharkify · independent software
+Vendor information checked 23 December 2026. Compare these with Sharkware when asked about dashcams, parked monitoring, custom gauges or camping. Neither listing establishes BYD approval. Check the exact grade, head-unit software and app version before recommending either. Do not assume apps can share camera or cluster access simultaneously.
+
+### Sharktooth
+[Developer feature list](https://www.sharktoothapp.com/) · [Purchase, compatibility and privacy terms](https://www.sharktoothapp.com/policies)
+- The developer lists Shark 6 Premium. Performance is marked as coming soon. Dynamic Cab Chassis support is unconfirmed.
+- Features include live vehicle data, custom dashboards and cluster layouts, Sentry and four-camera recording with compatible cameras and storage.
+- Optional physical controls use compatible DiKey hardware. The developer specifically excludes Sharkware Trigger controls. Check the latest release before buying hardware.
+
+### Sharkify
+[Android companion on Google Play](https://play.google.com/store/apps/details?id=au.com.sharkify.companion) · [iPhone companion on the Australian App Store](https://apps.apple.com/au/app/sharkify/id6831323852)
+- Promptive Group describes an in-vehicle app with a phone companion. The ute handles dashcam recording, parked Sentry events, Camp mode and a custom instrument cluster. The phone can review and save footage over Wi-Fi.
+- Driving recordings use front and rear cameras with optional side views. Check storage, camera availability and privacy settings. A compatible phone alone does not establish support for a vehicle grade or OTA version.
+
 ## Suspension and shock absorbers
 - Pedders [TrakRyder 144006](https://www.pedders.com.au/product/pedders-trakryder-shock-absorber-144006) and [Foam Cell 154006](https://www.pedders.com.au/product/pedders-trakryder-foam-cell-shock-absorber-154006) list 1.5 AWD and 2026+ 2.0 plug-in hybrid. [Foam Cell 151006](https://www.pedders.com.au/product/pedders-trakryder-foam-cell-shock-absorber-151006) lists 1.5 AWD. Confirm position, springs, ride height and exact grade for each.
 - Retailer [Suspension Supplies Australia](https://ssa.com.au/products/byd-shark-6-rear-shock-fc43068) lists Tough Dog FC43068 as a rear shock. Check lift range, constant load, quantity per package and compatibility with existing modifications. A shock listing does not change rated vehicle limits.
 
 ## Service filters
 - Retailer SuperSpares lists a [Ryco oil filter](https://www.superspares.com.au/ryco-oil-filter-for-byd-shark-6-premium-byd476zqf) for Premium BYD476ZQF from July 2024 and a [Ryco N99 cabin filter](https://www.superspares.com.au/ryco-n99-cabin-air-filter-for-byd-shark-6-1.5l-tur) for 1.5 L. Check the manufacturer code and dimensions. Retailer stock codes are not OE numbers. No 2.0 match established here.
-
